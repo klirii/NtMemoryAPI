@@ -1,6 +1,6 @@
 # NtMemoryAPI
 
-> A lightweight, header-only C++ 20 library for Windows process memory manipulation using direct syscalls.
+> Header-only C++ 20 library for Windows process memory manipulation using direct syscalls.
 
 NtMemoryAPI is an attempt to bring the Python [NtMemoryAPI](https://pypi.org/project/ntmemoryapi/) library to modern C++. It provides a clean, header-only interface for interacting with external process memory while relying on direct system calls instead of the Win32 API wherever possible.
 
